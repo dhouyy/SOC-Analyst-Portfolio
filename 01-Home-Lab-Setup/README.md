@@ -15,7 +15,7 @@ Build an isolated virtualized SOC lab environment to simulate attacks, capture h
 ## 🔗 Network Connectivity Proof
 Verified bidirectional communication between the Windows endpoint and Ubuntu VM via ICMP (`ping`).
 
-![Ping Test Screenshot](../ping-test.PNG)
+![Ping Test Screenshot](/ping-test.PNG)
 
 ## 🛡️ Sysmon Deployment
 Installed Microsoft Sysinternals **Sysmon** on the Windows endpoint using the industry-standard **SwiftOnSecurity** configuration (`sysmonconfig-export.xml`).
@@ -26,4 +26,5 @@ Default Windows Event Logs lack the granular visibility needed for effective thr
 ### Verification (Event ID 1 - Process Create)
 Confirmed Sysmon is actively capturing process creation telemetry in Windows Event Viewer (`Applications and Services Logs > Microsoft > Windows > Sysmon > Operational`).
 
-![Sysmon Event Viewer Screenshot](../sysmon-active.png)
+![Sysmon Event Viewer Screenshot](/sysmon-active.png)
+
