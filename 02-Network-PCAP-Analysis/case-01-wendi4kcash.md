@@ -17,5 +17,5 @@ Investigasi lalu lintas jaringan dari sampel `2020-12-03-traffic-analysis-quiz.p
 3. **TCP 3-Way Handshake:** Terkonfirmasi koneksi TCP penuh (`SYN` → `SYN, ACK`) antara `10.12.1.101` dan `206[.]189[.]56[.]140` pada port `443` yang berulang secara periodik sebagai aktivitas C2 beaconing.
 
 ## Wireshark Evidence
-![DNS C2 Resolution](./dns-evidence.png)
-![TCP Handshake & Beaconing](./tcp-handshake.png)
+![DNS C2 Resolution](./dns-evidence.PNG)
+![TCP Handshake & Beaconing](./tcp-handshake.PNG)
